@@ -1334,6 +1334,7 @@ make this tool possible:
 <a href="https://github.com/NDNey" title="David Ney"><img src="https://github.com/NDNey.png?size=64" width="64" height="64" alt="David Ney" /></a>
 <a href="https://github.com/neilieva" title="Neil Evans"><img src="https://github.com/neilieva.png?size=64" width="64" height="64" alt="Neil Evans" /></a>
 <a href="https://github.com/newgenappsa" title="Anurag"><img src="https://github.com/newgenappsa.png?size=64" width="64" height="64" alt="Anurag" /></a>
+<a href="https://github.com/ngolux" title="Tram Ngo"><img src="https://github.com/ngolux.png?size=64" width="64" height="64" alt="Tram Ngo" /></a>
 <a href="https://github.com/NguyenMatthew" title="Matthew Nguyen"><img src="https://github.com/NguyenMatthew.png?size=64" width="64" height="64" alt="Matthew Nguyen" /></a>
 <a href="https://github.com/nibelung-vault" title="nibelung-vault"><img src="https://github.com/nibelung-vault.png?size=64" width="64" height="64" alt="nibelung-vault" /></a>
 <a href="https://github.com/NicholasRBowers" title="Nicholas Bowers"><img src="https://github.com/NicholasRBowers.png?size=64" width="64" height="64" alt="Nicholas Bowers" /></a>
@@ -1770,6 +1771,7 @@ make this tool possible:
 <a href="https://github.com/veerjain1" title="Veer Jain"><img src="https://github.com/veerjain1.png?size=64" width="64" height="64" alt="Veer Jain" /></a>
 <a href="https://github.com/venkatvb" title="Venkatesh Babu AR"><img src="https://github.com/venkatvb.png?size=64" width="64" height="64" alt="Venkatesh Babu AR" /></a>
 <a href="https://github.com/venturaville" title="David Nicklay"><img src="https://github.com/venturaville.png?size=64" width="64" height="64" alt="David Nicklay" /></a>
+<a href="https://github.com/victor-crasnea" title="victor-crasnea"><img src="https://github.com/victor-crasnea.png?size=64" width="64" height="64" alt="victor-crasnea" /></a>
 <a href="https://github.com/victormoreira-esales" title="Victor Moreira"><img src="https://github.com/victormoreira-esales.png?size=64" width="64" height="64" alt="Victor Moreira" /></a>
 <a href="https://github.com/vidanov" title="Alexey Vidanov"><img src="https://github.com/vidanov.png?size=64" width="64" height="64" alt="Alexey Vidanov" /></a>
 <a href="https://github.com/vihaton" title="Vili Hätönen"><img src="https://github.com/vihaton.png?size=64" width="64" height="64" alt="Vili Hätönen" /></a>
